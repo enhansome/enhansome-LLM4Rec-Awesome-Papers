@@ -93,7 +93,7 @@
                 "open_issues": 8,
                 "owner": "HKUDS",
                 "repo": "RLMRec",
-                "stars": 468,
+                "stars": 469,
                 "topics": [
                   "collaborative-filtering",
                   "graph-neural-networks",
@@ -162,7 +162,7 @@
                 "open_issues": 4,
                 "owner": "LehengTHU",
                 "repo": "Agent4Rec",
-                "stars": 509,
+                "stars": 512,
                 "topics": [
                   "llm-based-agent",
                   "recommender-system"
@@ -207,7 +207,7 @@
                 "open_issues": 3,
                 "owner": "RUC-GSAI",
                 "repo": "YuLan-Rec",
-                "stars": 420,
+                "stars": 421,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:13.002Z"
@@ -249,7 +249,7 @@
                 "open_issues": 6,
                 "owner": "RUCAIBox",
                 "repo": "LLMRank",
-                "stars": 327,
+                "stars": 330,
                 "topics": [
                   "chatgpt",
                   "large-language-models",
@@ -573,7 +573,7 @@
                 "open_issues": 13,
                 "owner": "ljy0ustc",
                 "repo": "LLaRA",
-                "stars": 169,
+                "stars": 168,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:13.002Z"
@@ -800,7 +800,7 @@
                 "id": 536614303,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-15T20:41:05Z",
+                "last_commit": "2026-12-15T14:06:29Z",
                 "open_issues": 6,
                 "owner": "tabularis-ai",
                 "repo": "be_great",
@@ -853,7 +853,7 @@
                 "open_issues": 0,
                 "owner": "jeykigung",
                 "repo": "P5",
-                "stars": 383,
+                "stars": 382,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:13.002Z"
@@ -902,7 +902,7 @@
                 "open_issues": 0,
                 "owner": "LeeeeoLiu",
                 "repo": "U-NEED",
-                "stars": 22,
+                "stars": 23,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:13.002Z"
@@ -923,7 +923,7 @@
                 "open_issues": 1,
                 "owner": "westlake-repl",
                 "repo": "PixelRec",
-                "stars": 187,
+                "stars": 189,
                 "topics": [
                   "foundation-model",
                   "image-recommendation",
@@ -995,7 +995,7 @@
                 "open_issues": 3,
                 "owner": "westlake-repl",
                 "repo": "MicroLens",
-                "stars": 317,
+                "stars": 319,
                 "topics": [
                   "audio-recommendation",
                   "foundation-models",
@@ -1030,16 +1030,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
+                "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Group.",
                 "homepage": null,
                 "id": 674075444,
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-03-05T13:55:17Z",
-                "open_issues": 42,
+                "open_issues": 46,
                 "owner": "QwenLM",
                 "repo": "Qwen",
-                "stars": 22103,
+                "stars": 22253,
                 "topics": [
                   "chinese",
                   "flash-attention",
@@ -1090,7 +1090,7 @@
                 "open_issues": 5,
                 "owner": "ymcui",
                 "repo": "Chinese-LLaMA-Alpaca",
-                "stars": 18915,
+                "stars": 18907,
                 "topics": [
                   "alpaca",
                   "alpaca-2",
@@ -1123,7 +1123,7 @@
                 "open_issues": 608,
                 "owner": "zai-org",
                 "repo": "ChatGLM-6B",
-                "stars": 40823,
+                "stars": 40781,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:13.002Z"
@@ -1144,7 +1144,7 @@
                 "open_issues": 26,
                 "owner": "FreedomIntelligence",
                 "repo": "LLMZoo",
-                "stars": 2932,
+                "stars": 2930,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:13.002Z"
@@ -1165,7 +1165,7 @@
                 "open_issues": 105,
                 "owner": "LianjiaTech",
                 "repo": "BELLE",
-                "stars": 8255,
+                "stars": 8237,
                 "topics": [
                   "bloom",
                   "chinese-nlp",
@@ -1191,7 +1191,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T15:41:21.818Z",
+    "last_updated": "2027-01-02T00:50:19.070Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome papers and resources of recommender system on large language model (LLM).",
@@ -1203,7 +1203,7 @@
       "open_issues": 7,
       "owner": "WLiK",
       "repo": "LLM4Rec-Awesome-Papers",
-      "stars": 2337,
+      "stars": 2334,
       "topics": [
         "awesome",
         "datasets",
